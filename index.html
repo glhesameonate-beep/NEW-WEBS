@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Ellay ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="snow"></div>
+
+<section id="gate" class="gate">
+    <div class="gate-card">
+        <div class="gift">🎁</div>
+        <p class="eyebrow">A LITTLE CHRISTMAS SURPRISE</p>
+        <h1>Just for <em>Ellay</em></h1>
+        <p>A tiny world of memories, smiles, and sweet surprises.</p>
+
+        <input type="password" id="gatePass"
+            placeholder="Enter the special password">
+
+        <button class="btn primary" id="enter">
+            Open your gift ♡
+        </button>
+
+        <p id="gateError" class="error"></p>
+        <small>Made with love · Christmas 2026</small>
+    </div>
+</section>
+
+<div id="site" class="hidden">
+
+<!-- PERMANENT BACKGROUND MUSIC -->
+<div class="background-music">
+    <p>♫ A little song for Ellay ♡</p>
+
+    <audio id="backgroundMusic" controls loop preload="auto">
+        <source src="public/photos/videos/music/love-song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+</div>
+
+
+<header class="topbar">
+    <a class="brand" href="#" data-page="home">for ellay ♡</a>
+
+    <button id="menuToggle" class="menu-toggle">☰</button>
+
+    <nav id="nav">
+        <button class="nav active" data-page="home">Home</button>
+        <button class="nav" data-page="her">Her</button>
+        <button class="nav" data-page="memories">Memories</button>
+        <button class="nav" data-page="games">Games</button>
+        <button class="nav" data-page="media">Videos & Music</button>
+        <button class="nav" data-page="letter">Love Letter</button>
+        <button class="nav" data-page="secret">Secret</button>
+        <button class="nav" data-page="final">Final Gift</button>
+    </nav>
+</header>
+
+<main>
+
+<section class="page shown" id="page-home">
+    <div class="hero">
+        <p class="eyebrow">A LITTLE MAGIC, MADE JUST FOR YOU</p>
+
+        <h2>For the girl who makes<br>
+            <em>life a little lovelier.</em>
+        </h2>
+
+        <p class="hero-copy">
+            Dear Ellay, this little place is filled with reminders
+            that you are loved, appreciated, and one of a kind.
+        </p>
+
+        <button class="btn primary" data-go="her">
+            Explore your surprise →
+        </button>
+
+        <div class="ribbon">❄ Wrapped with care, made with love ❄</div>
+    </div>
+
+    <div class="note">
+        <span>✧</span>
+        <div>
+            <b>A little reminder for today</b>
+            <p>You deserve soft days, genuine smiles, and people
+            who notice the little things about you.</p>
+        </div>
+        <strong>♡</strong>
+    </div>
+
+    <div class="quick">
+        <button data-go="memories">
+            <span>📷</span>
+            <b>Little memories</b>
+            <small>Moments worth keeping</small>
+        </button>
+
+        <button data-go="games">
+            <span>🎀</span>
+            <b>Play a little</b>
+            <small>Something fun for you</small>
+        </button>
+
+        <button data-go="letter">
+            <span>💌</span>
+            <b>A letter for you</b>
+            <small>Words from my heart</small>
+        </button>
+    </div>
+</section>
+
+<section class="page" id="page-her">
+    <div class="heading">
+        <p class="eyebrow">FIVE LITTLE REASONS TO SMILE</p>
+        <h2>Your lovely gallery ♡</h2>
+        <p>Every picture is a little reminder of how special you are.</p>
+    </div>
+
+    <div id="featured" class="featured"></div>
+
+    <div class="uploadbar">
+        <div>
+            <b>Make this gallery yours</b>
+            <p>Choose up to five photos.</p>
+        </div>
+
+        <label class="btn soft">
+            Upload photos
+            <input id="featuredUpload" type="file"
+                accept="image/*" multiple hidden>
+        </label>
+    </div>
+</section>
+
+<section class="page" id="page-memories">
+    <div class="heading">
+        <p class="eyebrow">OUR STORY, ONE MOMENT AT A TIME</p>
+        <h2>Memory lane ♡</h2>
+        <p>Keep adding your favorite moments here.</p>
+    </div>
+
+    <div class="formline">
+        <label class="btn soft">
+            Choose photos
+            <input id="memoryUpload" type="file"
+                accept="image/*" multiple hidden>
+        </label>
+
+        <input id="memoryCaption"
+            placeholder="Write a little caption">
+
+        <input id="memoryDate" type="date">
+
+        <button id="addMemory" class="btn primary">
+            Save memory ♡
+        </button>
+    </div>
+
+    <div id="memories" class="memory-grid"></div>
+</section>
+
+<section class="page" id="page-games">
+    <div class="heading">
+        <p class="eyebrow">A LITTLE PLAYTIME</p>
+        <h2>Let's have some fun ♡</h2>
+        <p>Pick a game and collect a few smiles.</p>
+    </div>
+
+    <div class="game-tabs">
+        <button data-game="quiz">Love Quiz</button>
+        <button data-game="match">Memory Match</button>
+        <button data-game="words">Love Message</button>
+        <button data-game="catch">Catch Hearts</button>
+    </div>
+
+    <div id="game" class="gamebox"></div>
+</section>
+
+<section class="page" id="page-media">
+    <div class="heading">
+        <p class="eyebrow">SOUNDS & SCENES TO KEEP</p>
+        <h2>Our little media room ♫</h2>
+        <p>Your uploaded videos and songs are saved in this browser.</p>
+    </div>
+
+    <div class="media-columns">
+
+        <article class="panel">
+            <div class="panel-title">
+                <h3>🎞 Video memories</h3>
+
+                <label class="btn soft small">
+                    Add videos
+                    <input id="videoUpload" type="file"
+                        accept="video/*" multiple hidden>
+                </label>
+            </div>
+
+            <div id="videos" class="media-list"></div>
+        </article>
+
+        <article class="panel">
+            <div class="panel-title">
+                <h3>♫ Our playlist</h3>
+
+                <label class="btn soft small">
+                    Add music
+                    <input id="audioUpload" type="file"
+                        accept="audio/*" multiple hidden>
+                </label>
+            </div>
+
+            <div class="player">
+                <div class="disc">♫</div>
+                <p class="eyebrow">NOW PLAYING</p>
+                <h4 id="trackTitle">Choose a song</h4>
+
+                <audio id="audio" controls></audio>
+
+                <div class="player-buttons">
+                    <button id="prev">⏮</button>
+                    <button id="play">▶</button>
+                    <button id="next">⏭</button>
+                </div>
+            </div>
+
+            <div id="tracks" class="media-list"></div>
+        </article>
+
+    </div>
+</section>
+
+<section class="page" id="page-letter">
+    <div class="heading">
+        <p class="eyebrow">A FEW WORDS FROM MY HEART</p>
+        <h2>To my special Ellay ♡</h2>
+        <p>Open this whenever you need a little reminder.</p>
+    </div>
+
+    <button id="openLetter" class="envelope">
+        <span>💌</span>
+        <b>Open your letter</b>
+        <small>There is something I want you to know...</small>
+    </button>
+
+    <article id="letter" class="letter hidden">
+        <p class="eyebrow">CHRISTMAS 2026</p>
+        <h3>To my special Ellay,</h3>
+
+        <p>
+            Merry Christmas, love. I made this little surprise because
+            I wanted to give you something thoughtful, something you
+            can open and explore whenever you want.
+        </p>
+
+        <p>
+            I am truly happy to have you in my life. Even simple
+            moments feel special when I get to share them with you.
+            A little conversation or a laugh can make an ordinary
+            day feel brighter.
+        </p>
+
+        <p>
+            I hope you know how beautiful and special you are to me.
+            I admire your smile, your charm, and all the little things
+            that make you who you are.
+        </p>
+
+        <p>
+            Thank you for your time, your efforts, your care, and
+            the small things you do. I notice them, and they mean
+            more than you might think.
+        </p>
+
+        <p>
+            I hope we keep making more memories together:
+            more silly laughs, honest talks, little adventures,
+            and quiet moments that become special simply because
+            we share them.
+        </p>
+
+        <p>
+            You deserve happiness, care, kindness, and appreciation
+            on ordinary days too. I hope I can show you those things
+            through my actions.
+        </p>
+
+        <p>
+            Thank you for being you, Ellay. I hope this Christmas
+            brings you peace, warmth, and so many reasons to smile.
+        </p>
+
+        <p class="signature">Merry Christmas. With love. ♡</p>
+    </article>
+</section>
+
+<section class="page" id="page-secret">
+    <div class="heading">
+        <p class="eyebrow">A TINY SECRET JUST FOR YOU</p>
+        <h2>Behind the little lock ♡</h2>
+    </div>
+
+    <div class="secret-card">
+        <div class="lock">🔐</div>
+
+        <input id="secretPass" type="password"
+            placeholder="Enter the secret password">
+
+        <button id="unlockSecret" class="btn primary">
+            Unlock my message
+        </button>
+
+        <p id="secretError" class="error"></p>
+
+        <div id="secretMessage" class="secret-message hidden">
+            <h3>A reminder for you ♡</h3>
+            <p>
+                You are appreciated more than you know.
+                I hope you always feel free to be yourself,
+                and I hope life gives you many beautiful reasons to smile.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="page" id="page-final">
+    <div class="final">
+        <div class="big-sparkle">✧ ♡ ❄ ♡ ✧</div>
+        <p class="eyebrow">ONE LAST LITTLE SURPRISE</p>
+
+        <h2>Ellay, you are<br><em>one of a kind.</em></h2>
+
+        <p>
+            I hope this little gift reminds you that the smallest
+            moments can hold the biggest feelings.
+        </p>
+
+        <button id="finalButton" class="btn primary">
+            Open your final gift 🎁
+        </button>
+
+        <div id="finalMessage" class="final-message hidden">
+            <h3>Thank you for being you. ♡</h3>
+            <p>
+                May we keep choosing kindness, making memories,
+                and finding joy in the little things.
+                Merry Christmas, Ellay.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="page" id="page-studio">
+    <div class="heading">
+        <p class="eyebrow">YOUR CREATIVE CORNER</p>
+        <h2>Gift Studio ✧</h2>
+        <p>Manage your gallery and media from the sections above.</p>
+    </div>
+
+    <div class="panel studio">
+        <h3>Storage information</h3>
+        <p id="dbStatus">Opening local media database...</p>
+        <p>
+            Uploaded files are stored in IndexedDB on this browser.
+            This is persistent local storage, not cloud storage.
+        </p>
+
+        <button id="exportData" class="btn soft">
+            Export media backup
+        </button>
+
+        <button id="clearData" class="btn danger">
+            Delete all saved media
+        </button>
+    </div>
+</section>
+
+</main>
+
+<footer>Made with love for Ellay Remontal ♡ · Christmas 2026</footer>
+</div>
+
+<div id="viewer" class="viewer hidden">
+    <button id="closeViewer">×</button>
+    <img id="viewerImg" alt="Memory">
+    <p id="viewerText"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
